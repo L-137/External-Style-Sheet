@@ -1,0 +1,29 @@
+body {
+    background: #f0f0f0;
+    font-family: Verdana, sans-serif;
+    padding: 40px;
+}
+
+.bio-card {
+    background: white;
+    width: 500px;
+    padding: 30px;
+    margin: auto;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #34495E;
+}
+
+hr {
+    width: 50%;
+    border: 1px solid #34495E;
+}
+
+p {
+    font-size: 18px;
+    margin: 10px;
+}
